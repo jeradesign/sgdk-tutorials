@@ -22,7 +22,14 @@ int main(bool hard) {
   //write our tile 1 on plane A at (5,5) with pal 0
   VDP_setTileMapXY(BG_A, 1, 5, 5);
   VDP_setTileMapXY(BG_B, TILE_ATTR_FULL(PAL2, 0, 1, 0, 1), 6, 5);
-	
+
+  VDP_setTileMapXY(BG_A, TILE_ATTR_FULL(PAL1, 1, 0, 0, 1), 7, 7);
+  VDP_setTileMapXY(BG_B, TILE_ATTR_FULL(PAL2, 0, 0, 0, 1), 7, 7);
+  VDP_setTileMapXY(BG_A, TILE_ATTR_FULL(PAL1, 0, 0, 0, 1), 8, 7);
+  VDP_setTileMapXY(BG_B, TILE_ATTR_FULL(PAL2, 1, 0, 0, 1), 8, 7);
+
+  VDP_fillTileMapRect(BG_B, TILE_ATTR_FULL(PAL3, 0, 0, 0, 1), 12, 12, 8, 8);
+  
   while(1)
     {
       VDP_waitVSync();
