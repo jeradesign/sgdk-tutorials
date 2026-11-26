@@ -19,10 +19,13 @@ int main(bool hard)
   // fade in
   PAL_fadeIn(0, (4 * 16) - 1, palette, 20, TRUE);
 
-  MAP_scrollTo(bga, 9920, 1056);
-
+  int i = 0;
+  
   while(TRUE)
     {
+      MAP_scrollTo(bga, 9920 - i, 1056);
+      i++;
+
       // sync frame and do vblank process
       SYS_doVBlankProcess();
     }
