@@ -13,8 +13,7 @@ const u32 tile[8]=
 };
 
 int main(bool hard) {
-  // ... code
-	
+
   //we load our unique tile data at position 1 on VRAM
   VDP_loadTileData( (const u32 *)tile, 1, 1, 0); 
 	
@@ -22,12 +21,10 @@ int main(bool hard) {
 	
   //write our tile 1 on plane A at (5,5) with pal 0
   VDP_setTileMapXY(BG_A, 1, 5, 5);
-	
-  // ... code
+  VDP_setTileMapXY(BG_B, TILE_ATTR_FULL(PAL2, 0, 1, 0, 1), 6, 5);
 	
   while(1)
     {
-      // ... code
       VDP_waitVSync();
     }
 }
