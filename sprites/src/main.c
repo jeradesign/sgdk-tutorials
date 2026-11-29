@@ -20,6 +20,9 @@ int main(bool hard) {
     {
       SPR_setPosition(player, i, 100);
       ++i;
+      if (i >= 320) {
+        i = 0;
+      }
 
       SPR_update();
       SYS_doVBlankProcess();
