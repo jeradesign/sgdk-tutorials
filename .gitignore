@@ -1,1 +1,3 @@
 **/out
+rom_header.c
+**/res/**/*.h
